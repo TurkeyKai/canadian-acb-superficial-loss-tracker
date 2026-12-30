@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Canadian ACB &amp; Schedule 3 Tax Report</title>
+<style>
+  :root {
+    --bg: #fbf7f0;
+    --card: #fffdf8;
+    --ink: #241f1a;
+    --muted: #6c6258;
+    --accent: #b85d2b;
+    --accent2: #2d6a4f;
+    --border: #e6dccf;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 32px 18px;
+    background: var(--bg); color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Georgia, serif;
+    line-height: 1.6;
+  }
+  .wrap { max-width: 980px; margin: 0 auto; }
+  header { border-bottom: 2px solid var(--border); padding-bottom: 18px; margin-bottom: 24px; }
+  .eyebrow { text-transform: uppercase; letter-spacing: 0.12em; font-size: 12px; color: var(--accent); font-weight: 700; }
+  h1 { margin: 6px 0 8px; font-size: 30px; }
+  .sub { color: var(--muted); margin: 0; font-size: 15px; }
+  .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(195px, 1fr)); gap: 14px; margin: 22px 0; }
+  .kpi { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px 18px; }
+  .kpi .lbl { font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; }
+  .kpi .val { font-size: 24px; font-weight: 700; margin-top: 4px; color: var(--ink); }
+  .kpi .note { font-size: 12px; color: var(--accent2); margin-top: 2px; }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 22px; margin-bottom: 20px; }
+  h2 { margin: 0 0 12px; font-size: 19px; color: var(--accent); }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--border); }
+  th { color: var(--muted); font-size: 12px; text-transform: uppercase; }
+  .memo { white-space: pre-wrap; background: #f6efe4; padding: 16px; border-left: 4px solid var(--accent); border-radius: 8px; font-size: 14px; }
+  footer { text-align: center; color: var(--muted); font-size: 12px; margin-top: 28px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="eyebrow">Canadian Investor Tax · CRA Adjusted Cost Base &amp; 61-Day Superficial Loss</div>
+    <h1>Canadian ACB &amp; Schedule 3 Tax Report</h1>
+    <p class="sub">Weighted-average CAD cost tracking across BUY/SELL/DRIP/ROC events with automatic CRA superficial loss add-back.</p>
+  </header>
+  <section class="kpis"><div class="kpi"><div class="lbl">Net Capital Gain</div><div class="val">C$1,139.55</div><div class="note">After CRA superficial loss add-back</div></div><div class="kpi"><div class="lbl">Schedule 3 Taxable</div><div class="val">C$569.77</div><div class="note">50% CRA inclusion rate</div></div><div class="kpi"><div class="lbl">Denied Superficial Loss</div><div class="val">C$360.84</div><div class="note">1 61-day violation(s)</div></div><div class="kpi"><div class="lbl">Total Proceeds</div><div class="val">C$13,187.40</div><div class="note">3 realized dispositions</div></div></section>
+  
+  <div class="card">
+    <h2>Realized Capital Gains &amp; Losses by Disposition (CAD)</h2>
+    <svg viewBox="0 0 860 220" width="100%" style="background:#f9f4eb;border-radius:10px"><line x1="58" y1="101.0" x2="842" y2="101.0" stroke="#cbbba7" stroke-width="1.5"/><rect x="72.0" y="101.0" width="231.3" height="9.5" rx="5" fill="#c04b2d"/><text x="187.7" y="123.5" text-anchor="middle" font-size="11" font-weight="700" fill="#c04b2d">$-120</text><text x="187.7" y="208" text-anchor="middle" font-size="11" fill="#6c6258">NVDA (06-18)</text><rect x="331.3" y="73.8" width="231.3" height="27.2" rx="5" fill="#2d6a4f"/><text x="447.0" y="67.8" text-anchor="middle" font-size="11" font-weight="700" fill="#2d6a4f">$346</text><text x="447.0" y="208" text-anchor="middle" font-size="11" fill="#6c6258">XEQT.TO (09-20)</text><rect x="590.7" y="29.0" width="231.3" height="72.0" rx="5" fill="#2d6a4f"/><text x="706.3" y="23.0" text-anchor="middle" font-size="11" font-weight="700" fill="#2d6a4f">$914</text><text x="706.3" y="208" text-anchor="middle" font-size="11" fill="#6c6258">NVDA (11-05)</text></svg>
+  </div>
+  <div class="card">
+    <h2>CRA Schedule 3 Disposition Ledger</h2>
+    <table>
+      <tr><th>Date</th><th>Ticker</th><th>Shares</th><th>Proceeds</th><th>Disposed ACB</th><th>Denied SF Loss</th><th>Net Gain/Loss</th></tr>
+      <tr><td>2026-06-18</td><td><b>NVDA</b></td><td>20.0</td><td>C$3,091.20</td><td>C$3,565.43</td><td>C$360.84</td><td><b>C$-120.28</b></td></tr><tr><td>2026-09-20</td><td><b>XEQT.TO</b></td><td>80.0</td><td>C$2,896.00</td><td>C$2,550.35</td><td>C$0.00</td><td><b>C$345.65</b></td></tr><tr><td>2026-11-05</td><td><b>NVDA</b></td><td>35.0</td><td>C$7,200.20</td><td>C$6,279.07</td><td>C$0.00</td><td><b>C$914.18</b></td></tr>
+    </table>
+  </div>
+  <div class="card">
+    <h2>Local LM Studio Canadian Tax-Loss Harvesting Review (offline_deterministic)</h2>
+    <div class="memo">[Deterministic CRA Schedule 3 Tax Review]
+1. Total net capital gain is C$1,139.55 -> CRA Schedule 3 taxable capital gain (at 50% inclusion) = C$569.77.
+2. Detected 1 superficial-loss event(s) totaling C$360.84; denied losses were automatically added back to the remaining shares' ACB.
+3. Tax-Loss Harvesting Tip: Wait at least 31 calendar days before repurchasing identical securities (including across TFSA/RRSP/spousal accounts).</div>
+  </div>
+
+  <footer>Generated with zero-dependency Python · Kai Teng (TurkeyKai) Quantitative &amp; Actuarial Portfolio</footer>
+</div>
+</body>
+</html>
